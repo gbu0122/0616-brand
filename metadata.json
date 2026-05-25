@@ -1,0 +1,6 @@
+{
+  "name": "AI 마케팅 에이전시",
+  "description": "동네 알바생 인건비로 대기업 수준의 마케팅 성과를 만드는 AI 기반 마케팅 에이전시 랜딩 페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
